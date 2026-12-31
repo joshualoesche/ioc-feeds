@@ -1,10 +1,3 @@
-# P7 / DarkSword - Cloud-Storage-Bucket-FQDNs (Server-Listen-Bilder, Payloads)
-# Quelle: iVerify, abgerufen 2026-12-30.
-# NUR MONITOR, NUR als vollstaendiger FQDN. NIEMALS auf myqcloud.com / aliyuncs.com /
-# amazonaws.com kuerzen - das wuerde Tencent/Alibaba/AWS komplett sperren.
-# Bucket-Namen werden recycelt -> kein Blocking.
-
-# --- Tencent COS (.myqcloud.com) ---
 7ozehoqxp81ktjc-1431517582.cos.ap-guangzhou.myqcloud.com
 9kqoh1fxnakt5qu-1420397253.cos.ap-singapore.myqcloud.com
 btg6rgvsux857tm-1431517582.cos.ap-chengdu.myqcloud.com
@@ -18,14 +11,12 @@ tgumrnaevbpcd6o-1431517582.cos.ap-beijing.myqcloud.com
 v3yfpkw6tgqdera-1431517582.cos.ap-shanghai.myqcloud.com
 zfsemri49wwg7by-1420397253.cos.ap-chengdu.myqcloud.com
 zmpji4ztkk2sjt8-1420397253.cos.ap-shanghai.myqcloud.com
-# --- Alibaba OSS (.aliyuncs.com) ---
 bmmjiw1tatr9cgggfpamzjih00k.oss-ap-northeast-2.aliyuncs.com
 f5vfk919lbs4mxi31svpbrrtvak.oss-cn-hongkong.aliyuncs.com
 gwdf1oh3dseittbqmdqsbeoem0i.oss-ap-southeast-1.aliyuncs.com
 kforf1a5jzevsao1sne8vstqv0.oss-ap-northeast-2.aliyuncs.com
 phpw7pwknfpfvg37mrage53gnk.oss-cn-hongkong.aliyuncs.com
 sid2s7xr6i2ciukhxnavuaoy9m.oss-ap-southeast-1.aliyuncs.com
-# --- AWS S3 (.amazonaws.com) ---
 bjboibqsdf.s3.eu-south-1.amazonaws.com
 hiljbyviqo-xrrnvo74t-lzoiqv4m.s3.ap-southeast-1.amazonaws.com
 mebcztv.s3.us-east-1.amazonaws.com
