@@ -2,9 +2,8 @@
 # Quelle: iVerify, abgerufen 2026-12-30.
 #
 # NICHT fuer iOS-Abgleich: Apples Sandbox erlaubt KEIN Datei-/Hash-Scanning auf dem
-# iPhone - weder Sophos Mobile (MDM) noch Intercept X for Mobile koennen das. Sophos
-# sagt selbst: "classic antivirus device or app scanning is not applicable to iOS".
-# Verwertbar nur: (1) Windows/macOS-Intercept-X-Endpoints, falls ein Sample dort landet,
+# iPhone - weder MDM- noch Mobile-Security-Apps koennen das.
+# Verwertbar nur: (1) Windows/macOS-Endpoint-Schutz, falls ein Sample dort landet,
 # (2) Geraetforensik / MVT an einem iPhone-Backup. Referenz, kein Feed.
 #
 # ACHTUNG: zwei Loader-Hashes (mit * markiert) kamen in der abgerufenen Kopie evtl.
