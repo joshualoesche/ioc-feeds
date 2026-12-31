@@ -1,9 +1,3 @@
-# P7 / DarkSword iOS-Infostealer - C2- und Kit-Domains
-# Quelle: iVerify (single-source), Blogpost "iPhone stealer hides server list", abgerufen 2026-12-30.
-# HUNT/MONITOR. Angreifer-registrierte Zufallsdomains, geringes FP-Risiko. Erst Monitor, dann ggf. Block.
-# Einsatz: Firewall-Domain-Feed oder Web-Filter auf verwalteten iOS-Geraeten.
-
-# --- Upload-/C2-Server (business-parent) ---
 boy-excess7jno.org
 danger0fanzmo7.io
 drastic5myth9o.net
@@ -14,18 +8,14 @@ legal3djpullij.com
 po5ntxjjrapidp.org
 rate4base3xxf3.com
 spiceperf9ctpxwx.net
-# --- Upload-/C2 (prealloc-22-inner-tuiliu) ---
 eavalidaddi2te.net
 friendt3ibeaugust.net
-# --- Upload-/C2 (bee) ---
 3cmelodybeginy.com
 pony47couchmso.org
-# --- Fruehere Builds (.cc) ---
 flnlwx.cc
 hudiea.cc
 feidud.cc
 chlmbt.cc
-# --- Kit-Deployment und weitere ---
 awake1combine9q.net
 beef-3jzairport.net
 earlyopinion9d.net
@@ -40,7 +30,5 @@ sisterhigh28d0.com
 connect-issue8l.com
 rapid-approve5s.net
 rub9ercradleslab.org
-# --- Visitor-Beacon ---
 2695ce4lgeh-ncrwdrci0.org
-# --- Frueherer Kit-Host ---
 sfcpeo.cc
